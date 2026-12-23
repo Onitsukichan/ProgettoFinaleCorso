@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca6be7781fac2642a42ab571544a853, type: 3}
+  m_Name: Test_Adventure_01
+  m_EditorClassIdentifier: 
+  cardId: 
+  displayName: Cripta Abbandonata
+  rulesText: Testo descrittivo della carta blablabla nianlnala
+  artwork: {fileID: 0}
+  cardOptionalEffect: {fileID: 0}
+  nrOfThrophies: 2
+  tasksRows:
+  - listTasks:
+    - {fileID: 11400000, guid: 054b18ef81cc9f4429371cd932cacdbd, type: 2}
+    - {fileID: 11400000, guid: 65d290013c57d194fbb78006fff9e0e9, type: 2}
+    orderIndex: 0
+    isMonsterSpawnableOn: 1
+  - listTasks:
+    - {fileID: 11400000, guid: d542e5d688801ae4c803e1094ad9f23d, type: 2}
+    orderIndex: 1
+    isMonsterSpawnableOn: 0
+  - listTasks:
+    - {fileID: 11400000, guid: 412ad1f34c72e0c45bc2e8d67064c4ef, type: 2}
+    orderIndex: 2
+    isMonsterSpawnableOn: 0
+  penalities: 0a0000000600000007000000
+  prizes: 040000000500000003000000
+  isTasksToDoInOrder: 1
+  terrorEffect: {fileID: 0}
+  midnightEffect: {fileID: 0}
+  otherworldCard: 0

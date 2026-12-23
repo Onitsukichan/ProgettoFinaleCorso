@@ -1,22 +1,26 @@
 using System.Collections;
 using System.Collections.Generic;
+using Unity.VisualScripting;
 using UnityEngine;
-
+[CreateAssetMenu(menuName = "ElderSign/Dice/Yellow", fileName = "YellowDice")]
 public class YellowDice : BaseDice
 {
     protected override string DiceColor => "yellow";
 
-    public YellowDice()
+    void OnEnable()
     {
-        faces = new List<DiceFace>
+        if (faces == null || faces.Count == 0)
         {
-            DiceFace.CLUE_4,
-            DiceFace.CLUE_2,
-            DiceFace.CLUE_3,
-            DiceFace.PARCHMENT,
-            DiceFace.CLUE_1,
-            DiceFace.SKULL
-        };
+            faces = new List<DiceFace>
+            {
+                DiceFace.CLUE_4,
+                DiceFace.CLUE_3,
+                DiceFace.PARCHMENT,
+                DiceFace.CLUE_1,
+                DiceFace.CLUE_2,
+                DiceFace.SKULL
+            };
+        }
     }
 
 
