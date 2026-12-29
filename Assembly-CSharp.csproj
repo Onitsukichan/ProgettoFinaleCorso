@@ -99,6 +99,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\VertexJitter.cs" />
     <Compile Include="Assets\Scripts\UI\TaskIconView.cs" />
     <Compile Include="Assets\Scripts\UI\DieView.cs" />
+    <Compile Include="Assets\Scripts\Models\BaseSO\Channel\EffectChannelSO.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_DigitValidator.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\Scripts\Managers\MonsterRegistry.cs" />
@@ -140,6 +141,7 @@
     <Compile Include="Assets\Scripts\Dices\DiceReader.cs" />
     <Compile Include="Assets\Scripts\InteractableObjects\Computer.cs" />
     <Compile Include="Assets\Scripts\Managers\AdventureChoiceController.cs" />
+    <Compile Include="Assets\Scripts\Models\Builders\GameContextBuilder.cs" />
     <Compile Include="Assets\Scripts\Managers\DoomManager.cs" />
     <Compile Include="Assets\Scripts\UI\TaskCellView.cs" />
     <Compile Include="Assets\Scripts\InteractableObjects\Sofa.cs" />

@@ -1,0 +1,39 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ca6be7781fac2642a42ab571544a853, type: 3}
+  m_Name: GalaInTheGreatHall
+  m_EditorClassIdentifier: 
+  cardId: 1
+  displayName: Gala in the Great Hall
+  rulesText: None of the conspicuously wealthy guests showed any concern as I screamed
+    about the doom that we were all about to face
+  artwork: {fileID: 10905, guid: 0000000000000000f000000000000000, type: 0}
+  cardOptionalEffect: {fileID: 0}
+  nrOfThrophies: 2
+  tasksRows:
+  - listTasks:
+    - {fileID: 11400000, guid: 054b18ef81cc9f4429371cd932cacdbd, type: 2}
+    - {fileID: 11400000, guid: 65d290013c57d194fbb78006fff9e0e9, type: 2}
+    - {fileID: 11400000, guid: 890c6009a53a98d40856c1cdecc540ef, type: 2}
+    orderIndex: 0
+    isMonsterSpawnableOn: 0
+  - listTasks:
+    - {fileID: 11400000, guid: 744071eaf95f09d41abda21af27ee084, type: 2}
+    - {fileID: 11400000, guid: 2c7829530a28b5342953498913f4758f, type: 2}
+    orderIndex: 1
+    isMonsterSpawnableOn: 0
+  penalities: 0a000000
+  prizes: 03000000030000000200000005000000
+  isTasksToDoInOrder: 0
+  terrorEffect: {fileID: 0}
+  midnightEffect: {fileID: 0}
+  otherworldCard: 0

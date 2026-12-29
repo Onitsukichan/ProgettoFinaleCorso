@@ -62,7 +62,9 @@
   <ItemGroup>
     <Compile Include="Assets\Editor\ExportSprites.cs" />
     <Compile Include="Assets\Editor\DiceCubeGenerator.cs" />
+    <Compile Include="Assets\Editor\SOEditorPopup.cs" />
     <Compile Include="Assets\Editor\TestCardGenerator.cs" />
+    <Compile Include="Assets\Editor\SOCreator.cs" />
   </ItemGroup>
   <ItemGroup>
     <Reference Include="UnityEngine">

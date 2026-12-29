@@ -3233,9 +3233,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 7a6600ba82b8eae47a170551c463397d, type: 2}
   - {fileID: 11400000, guid: 7a6600ba82b8eae47a170551c463397d, type: 2}
   - {fileID: 11400000, guid: 7a6600ba82b8eae47a170551c463397d, type: 2}
-  - {fileID: 11400000, guid: 7a6600ba82b8eae47a170551c463397d, type: 2}
-  - {fileID: 11400000, guid: 7a6600ba82b8eae47a170551c463397d, type: 2}
-  - {fileID: 11400000, guid: 7a6600ba82b8eae47a170551c463397d, type: 2}
+  - {fileID: 11400000, guid: ceee32571f48434498b4e8163aedc7c5, type: 2}
   commonItems: []
   uniqueItems: []
   spells: []

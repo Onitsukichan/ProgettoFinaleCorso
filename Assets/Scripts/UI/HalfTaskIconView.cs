@@ -16,11 +16,11 @@ public class HalfTaskIconView : MonoBehaviour
         if (leftSymbol != null) leftSymbol.sprite = TaskSprites.Get(up);
         if (rightSymbol != null && bottom != SingleTask.NONE) rightSymbol.sprite = TaskSprites.Get((SingleTask)bottom);
 
-        bool show1 = amountUp > 0;
+        bool show1 = amountUp != 0;
         requiredAmount1.gameObject.SetActive(show1);
         if (show1) requiredAmount1.text = amountUp.ToString();
 
-        bool show2 = amountBottom > 0;
+        bool show2 = amountBottom != 0;
         requiredAmount2.gameObject.SetActive(show2);
         if (show2) requiredAmount2.text = amountBottom.ToString();
 

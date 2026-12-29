@@ -9,15 +9,15 @@ public class FullTaskIconView : MonoBehaviour
     [SerializeField] private Image symbol;
     [SerializeField] private TMP_Text requiredAmount;
 
-    public void Bind(SingleTask task, int investigations)
+    public void Bind(SingleTask task, int amount)
     {
         if (symbol != null) symbol.sprite = TaskSprites.Get(task);
 
         if (requiredAmount != null)
         {
-            bool show = investigations > 0;
+            bool show = amount != 0;
             requiredAmount.gameObject.SetActive(show);
-            if (show) requiredAmount.text = investigations.ToString();
+            if (show) requiredAmount.text = amount.ToString();
         }
     }
 }

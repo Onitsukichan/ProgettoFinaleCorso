@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d3f0ebc3e358c734eb15d3cff1216bd7, type: 3}
+  m_Name: EffettoEntrataPerdiSanitaOStamina
+  m_EditorClassIdentifier: 
+  kind: 0
+  descriptionOfTheEffect: "Entrata: perdi 1 Sanit\xE0 o Stamina"
+  amount: 0
+  trigger: 8
+  item: {fileID: 0}
+  requirementOnChoice:
+    type: 0
+    requiredAmount: 0
+    requiredItemType: 4
+    alternativeEffect: {fileID: 0}
+  choicePrompt: "Scegli se perdere un punto sanit\xE0 o un punto stamina"
+  options:
+  - label: "Perdi un punto sanit\xE0"
+    effect: {fileID: 11400000, guid: 893d962def465aa4d9b33187db71907c, type: 2}
+  - label: Perdi un punto stamina
+    effect: {fileID: 11400000, guid: 728b85277627ca149b17c5100e6f6727, type: 2}
+  channel: {fileID: 11400000, guid: f428fab2a31b6dc4bb5b61b54a9ef63d, type: 2}

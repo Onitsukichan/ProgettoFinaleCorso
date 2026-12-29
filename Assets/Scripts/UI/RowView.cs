@@ -15,18 +15,10 @@ public class RowView : MonoBehaviour
 
     public void Bind(GroupOfTasks rowData)
     {
-        bool show = false;
-
-        show = rowData.isMonsterSpawnableOn;
+        bool show = rowData.isMonsterSpawnableOn;
         borderMonster.enabled = show;
         
-        if (rowData.listTasks.Count == 0 && !show)
-        {
-            taskParent.gameObject.SetActive(false);
-        } else
-        {
-            taskParent.gameObject.SetActive(true);
-        }
+        taskParent.gameObject.SetActive(rowData.listTasks.Count > 0 || show);
     }
 
     public void SetOrderIndicator(bool show)

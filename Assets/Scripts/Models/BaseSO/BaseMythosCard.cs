@@ -7,4 +7,5 @@ public class MythosCard : BaseCard
     public List<BaseEffect> drawEffects;
     public BaseEffect persistentEffect;
 
+
 }

@@ -11,5 +11,5 @@ public class BaseItem : BaseCard
 
 public enum ItemType
 {
-    COMMON, UNIQUE, SPELL, ALLY
+    COMMON, UNIQUE, SPELL, ALLY, NONE
 }

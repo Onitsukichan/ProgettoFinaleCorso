@@ -1,0 +1,29 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fb051202fa0eaa64ea43a6a5f89105ce, type: 3}
+  m_Name: DarkYoung
+  m_EditorClassIdentifier: 
+  cardId: 1
+  displayName: Dark Young
+  rulesText: I had thought it was an old, gnarled three at first, until it reached
+    for me.
+  artwork: {fileID: 21300000, guid: 2f6618ca4af94df49884ca327b3c36f6, type: 3}
+  cardOptionalEffect: {fileID: 0}
+  nrOfThrophies: 2
+  tasksRows:
+  - listTasks:
+    - {fileID: 11400000, guid: 65d290013c57d194fbb78006fff9e0e9, type: 2}
+    - {fileID: 11400000, guid: d542e5d688801ae4c803e1094ad9f23d, type: 2}
+    - {fileID: 11400000, guid: 2c7829530a28b5342953498913f4758f, type: 2}
+    orderIndex: 0
+    isMonsterSpawnableOn: 0
+  prefabMonsterToSpawn: {fileID: 0}

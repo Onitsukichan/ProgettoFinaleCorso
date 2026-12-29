@@ -6,8 +6,7 @@ using UnityEngine;
 public class GameContext
 {
     public BasePlayer activePlayer;          // il personaggio che sta giocando. in caso si faccia multiplayer è da gestire
-    public List<DiceFace> lastResults;       // risultati dell'ultimo tiro
-    public List<DiceFace> rerollableDice;    // dadi ancora disponibili
+    public List<DieResult> lastResults;       // risultati dell'ultimo tiro
     public int currentDoomTrackIndex;
     public int currentElderSignsCollected;
     public BaseOlderOne greatOldOne;

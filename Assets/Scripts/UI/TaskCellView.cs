@@ -29,7 +29,7 @@ public class TaskCellView : MonoBehaviour
             : t.data.simbolA.ToString();
 
         if (t.resolved) return $"{sym} OK";
-        if (t.data.amountA <= 1 && !t.IsHalf) return sym;
+        if (t.data.amountA != 0 && !t.IsHalf) return sym;
         return $"{sym} {t.SumA}/{t.data.amountA}";
     }
 }

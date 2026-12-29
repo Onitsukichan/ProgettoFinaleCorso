@@ -31,16 +31,7 @@ public class EventManager : MonoBehaviour
         var turn = TurnManager.Instance;
         var pm = PlayerManager.Instance;
 
-        return new GameContext
-        {
-            activePlayer = pm.activePlayer,
-            greatOldOne = doom != null ? doom.GreatOldOne : null,
-            lastResults = pool != null ? new List<DiceFace>(pool.LastResults) : new List<DiceFace>(),
-            currentDoomTrackIndex = doom != null ? doom.DoomTrackIndex : 0,
-            currentElderSignsCollected = doom != null ? doom.ElderSignsCollected : 0,
-            greatOldOneAwakened = doom != null && doom.IsAwakened,
-            actualClockHour = turn != null ? turn.CurrentHour : HourOfClock.Midnight
-        };
+        return GameContextBuilder.Build();
     }
 
     // ---------- Esecuzione per trigger ----------

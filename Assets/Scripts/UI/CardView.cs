@@ -128,8 +128,8 @@ public class CardView : MonoBehaviour
         rowView.ClearTasks();
         Debug.Log($"[CardView] {c.displayName}: tasksRows={(c.tasksRows == null ? "NULL" : c.tasksRows.Count.ToString())}");
         if (index >= c.tasksRows.Count) return;
-
         var rowData = c.tasksRows[index];
+        rowView.Bind(rowData);
         for (int t = 0; t < rowData.listTasks.Count; t++)
         {
             var icon = Instantiate(taskIconPrefab, rowView.TaskParent);
