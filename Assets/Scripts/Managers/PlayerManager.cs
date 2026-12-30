@@ -71,7 +71,9 @@ public class PlayerManager : MonoBehaviour
         if (character.startingItems != null)
         {
             foreach (var item in character.startingItems)
-                if (item != null) inventory.Add(item);
+            { //TODO: se l'item non è nullo, allora in base al tipo pesca una carta oggetto
+              }
+                
         }
 
         RaiseAll();

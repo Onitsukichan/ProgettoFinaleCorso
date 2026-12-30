@@ -86,6 +86,7 @@
     <Compile Include="Assets\ScriptableObjects\Dice\YellowDice.cs" />
     <Compile Include="Assets\Scripts\Events\DoomAdvancedEvent.cs" />
     <Compile Include="Assets\ScriptableObjects\Dice\GreenDice.cs" />
+    <Compile Include="Assets\Scripts\Events\AwakenedOlderOneEvent.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />

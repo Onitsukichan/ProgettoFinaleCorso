@@ -6,9 +6,11 @@ public class CardResolutionManager : MonoBehaviour
 {
     private static CardResolutionManager instance;
 
-    [SerializeField] private CameraManager cameraManager;
+    [SerializeField]
+    private CameraManager cameraManager;
     public static CardResolutionManager Instance { get => instance; private set => instance = value; }
-    [SerializeField] private CardResolutionView view;
+    [SerializeField]
+    private CardResolutionView view;
 
 
     private BaseAdventureCard card;
@@ -38,9 +40,22 @@ public class CardResolutionManager : MonoBehaviour
 
     }
 
+    private void Start()
+    {
+        var hub = GameEvents.Hub;
+        if (hub == null) { Debug.LogError("[CardResolution] EventHub mancante."); return; }
+        hub.DiceRolled.Subscribe(OnDiceRolled);
+    }
+   
+    private void OnDiceRolled(GameContext ctx)
+    {
+        if (view == null || !view.gameObject.activeInHierarchy) return;
+        view.ShowDiceSelection();
+    }
 
     void OnDestroy()
     {
+        GameEvents.Hub?.DiceRolled?.Unsubscribe(OnDiceRolled);
         // Evita che una Instance "morta" resti appesa
         if (Instance == this) Instance = null;
     }

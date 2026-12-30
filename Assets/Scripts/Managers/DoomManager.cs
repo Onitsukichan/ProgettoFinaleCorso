@@ -10,9 +10,6 @@ public class DoomManager : MonoBehaviour
     public int DoomTrackIndex { get; private set; }
     public int ElderSignsCollected { get; private set; }
     public bool IsAwakened { get; private set; }
-    public event System.Action<int> OnDoomChanged;        // nuovo indice
-    public event System.Action<int> OnElderSignsChanged;  // totale segni
-    public event System.Action OnAwakened;
 
     private void Awake()
     {
@@ -43,11 +40,11 @@ public class DoomManager : MonoBehaviour
         }
 
         DoomTrackIndex = target;
-        OnDoomChanged?.Invoke(DoomTrackIndex);
+        GameEvents.Hub?.DoomAdvanced?.Raise(GameContextBuilder.Build());
         if (DoomTrackIndex >= GreatOldOne.doomTrack.Count)
         {
             IsAwakened = true;
-            OnAwakened?.Invoke();
+            GameEvents.Hub?.AwakenedOlderOne?.Raise(GameContextBuilder.Build());
         }
     }
 
@@ -55,6 +52,6 @@ public class DoomManager : MonoBehaviour
     {
         if (IsAwakened) return;
         ElderSignsCollected += amount;
-        OnElderSignsChanged?.Invoke(ElderSignsCollected);
+        //TODO evento OnElderSignsChanged?.Invoke(ElderSignsCollected);
     }
 }

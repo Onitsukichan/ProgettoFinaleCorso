@@ -10,6 +10,7 @@ public class BaseOlderOne : BaseCard
     public string ephitet;  // mostrato sotto displayName, font diverso
     public int elderSignsRequired;
     public List<DoomTrackSymbols> doomTrack;
+    public List<BaseTask> tasks;
 
 }
 public enum DoomTrackSymbols

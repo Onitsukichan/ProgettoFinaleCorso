@@ -3,7 +3,10 @@ guid: 057edd4d381f95e468f94957ef98222a
 MonoImporter:
   externalObjects: {}
   serializedVersion: 2
-  defaultReferences: []
+  defaultReferences:
+  - startingCharacter: {instanceID: 0}
+  - startingAncientOne: {instanceID: 0}
+  - hub: {fileID: 11400000, guid: 6b0b3b767e7aa2949966cb01271693ef, type: 2}
   executionOrder: 0
   icon: {instanceID: 0}
   userData: 

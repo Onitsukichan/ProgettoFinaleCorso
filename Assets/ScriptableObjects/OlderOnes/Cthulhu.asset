@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dcd18b85748ffe54d99535824d76d19a, type: 3}
+  m_Name: Cthulhu
+  m_EditorClassIdentifier: 
+  cardId: 1
+  displayName: Cthulhu
+  rulesText: Reduce each investigator's maximum sanity and stamina by 1
+  artwork: {fileID: 0}
+  attack: {fileID: 0}
+  specialAbility: {fileID: 0}
+  attackDescription: When Cthulhu attacks, each investigator must reduce either his
+    maximum sanity or maximum stamina by 1. Then add 1 doom token to the doom track.
+    (Monsters do not appear after Cthulhu has awoken.)
+  ephitet: Dream of Madness
+  elderSignsRequired: 13
+  doomTrack: 0000000000000000010000000000000001000000000000000100000000000000010000000000000000000000
+  tasks:
+  - {fileID: 11400000, guid: d542e5d688801ae4c803e1094ad9f23d, type: 2}
+  - {fileID: 11400000, guid: 65d290013c57d194fbb78006fff9e0e9, type: 2}
+  - {fileID: 11400000, guid: 890c6009a53a98d40856c1cdecc540ef, type: 2}

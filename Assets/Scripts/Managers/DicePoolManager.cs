@@ -4,15 +4,19 @@ using UnityEngine;
 
 public class DicePoolManager : MonoBehaviour
 {
-    [SerializeField] private CameraManager cameraManager;
-    [SerializeField] private CardResolutionView resolutionView;
+    [SerializeField]
+    private CameraManager cameraManager;
     public static DicePoolManager Instance { get => instance; private set => instance = value; }
 
-    [SerializeField] private DiceGroup green = new DiceGroup { label = "Green", total = 6, inPool = true };
-    [SerializeField] private DiceGroup red = new DiceGroup { label = "Red", total = 1 };
-    [SerializeField] private DiceGroup yellow = new DiceGroup { label = "Yellow", total = 1 };
+    [SerializeField]
+    private DiceGroup green = new DiceGroup { label = "Green", total = 6, inPool = true };
+    [SerializeField]
+    private DiceGroup red = new DiceGroup { label = "Red", total = 1 };
+    [SerializeField]
+    private DiceGroup yellow = new DiceGroup { label = "Yellow", total = 1 };
 
-    [SerializeField] private DiceTray activeTray;
+    [SerializeField]
+    private DiceTray activeTray;
     public float throwForce = 3f;
     public float spinTorque = 2f;
     public float downwardBias = 0.5f;
@@ -79,8 +83,10 @@ public class DicePoolManager : MonoBehaviour
 
         if (Results.Count > i) Results.RemoveRange(i, Results.Count - i);
 
+        GameEvents.Hub?.DiceRolled?.Raise(GameContextBuilder.Build());
+
         Debug.Log($"Risultati: {string.Join(", ", Results.ConvertAll(r => $"{r.face}:{r.state}"))}");
-        resolutionView.ShowDiceSelection();
+        
     }
    
 

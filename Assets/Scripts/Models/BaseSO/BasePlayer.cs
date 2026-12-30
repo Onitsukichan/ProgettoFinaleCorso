@@ -14,6 +14,6 @@ public class BasePlayer : BaseCard
     public int maxSanity;
 
     [SerializeField]
-    public List<BaseItem> startingItems;
+    public List<ItemType> startingItems;
 
 }

@@ -4,14 +4,22 @@ using UnityEngine.UI;
 
 public class CardResolutionView : MonoBehaviour
 {
-    [SerializeField] private CardResolutionManager manager;
-    [SerializeField] private Transform diceParent;
-    [SerializeField] private Transform cellsParent;
-    [SerializeField] private GameObject dieButtonPrefab;
-    [SerializeField] private GameObject cellPrefab;
-    [SerializeField] private Button failureButton;
-    [SerializeField] private Button focusButton;
-    [SerializeField] private Transform parentAdvCard;
+    [SerializeField]
+    private CardResolutionManager manager;
+    [SerializeField]
+    private Transform diceParent;
+    [SerializeField]
+    private Transform cellsParent;
+    [SerializeField]
+    private GameObject dieButtonPrefab;
+    [SerializeField]
+    private GameObject cellPrefab;
+    [SerializeField]
+    private Button failureButton;
+    [SerializeField]
+    private Button focusButton;
+    [SerializeField]
+    private Transform parentAdvCard;
 
 
     private readonly List<DieView> dieViews = new List<DieView>();

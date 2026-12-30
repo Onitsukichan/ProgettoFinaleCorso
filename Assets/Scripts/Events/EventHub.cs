@@ -13,9 +13,14 @@ public class EventHub : ScriptableObject
     private MonsterSpawnedEvent monsterSpawned;
     [SerializeField]
     private DiceRolledEvent diceRolled;
+    [SerializeField]
+    private AwakenedOlderOneEvent awakenedOlderOne;
+
+    
 
     public DoomAdvancedEvent DoomAdvanced => doomAdvanced;
     public MidnightEvent Midnight => midnight;
     public MonsterSpawnedEvent MonsterSpawned => monsterSpawned;
     public DiceRolledEvent DiceRolled => diceRolled;
+    public AwakenedOlderOneEvent AwakenedOlderOne => awakenedOlderOne;
 }

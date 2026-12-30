@@ -10,8 +10,6 @@ public class TurnManager : MonoBehaviour
     public HourOfClock CurrentHour { get; private set; }
     public int TurnNumber { get; private set; }
 
-    public event System.Action<HourOfClock> OnHourChanged;
-
     public int DayNumber { get; private set; }
     private void Awake()
     {
@@ -38,6 +36,8 @@ public class TurnManager : MonoBehaviour
         if (CurrentHour == HourOfClock.Midnight)
         {
             DayNumber++;
+            GameEvents.Hub?.Midnight?.Raise(GameContextBuilder.Build());
+            //TODO rimuovere
             EventManager.Instance?.FireMidnightEffects();
         }
     }

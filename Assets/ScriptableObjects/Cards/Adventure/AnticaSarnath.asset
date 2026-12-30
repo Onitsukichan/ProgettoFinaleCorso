@@ -33,7 +33,7 @@ MonoBehaviour:
     orderIndex: 1
     isMonsterSpawnableOn: 0
   penalities: 08000000080000000700000007000000
-  prizes: 03000000000000000500000005000000
+  prizes: 03000000010000000500000005000000
   isTasksToDoInOrder: 0
   terrorEffect: {fileID: 0}
   midnightEffect: {fileID: 0}

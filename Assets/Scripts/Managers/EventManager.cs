@@ -137,7 +137,7 @@ public class EventManager : MonoBehaviour
         if (target == null) return;
 
         registry.PlaceOn(target, monster, 0);
-
+        GameEvents.Hub?.MonsterSpawned?.Raise(monster.data);
     }
 
     public void FireMidnightEffects()

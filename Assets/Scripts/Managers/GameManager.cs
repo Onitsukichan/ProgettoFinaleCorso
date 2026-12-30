@@ -15,12 +15,19 @@ public class GameManager : MonoBehaviour
     [SerializeField] private bool autoStart = true;
 
     public bool IsGameStarted { get; private set; }
+    [Header("Eventi")]
+    [SerializeField] private EventHub hub;
+
+    public EventHub Hub => hub;
 
     private void Awake()
     {
         if (Instance != null && Instance != this) { Destroy(gameObject); return; }
         Instance = this;
         DontDestroyOnLoad(gameObject);
+
+        if (hub == null) Debug.LogError("[GameManager] EventHub mancante.");
+        else GameEvents.SetHub(hub);
     }
 
     private void OnDestroy()

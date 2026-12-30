@@ -13,4 +13,6 @@ public abstract class GameEventSO<T> : GameEventSO
     public void Unsubscribe(Action<T> h) => handlers -= h;
 
     public void Raise(T payload) => handlers?.Invoke(payload);
+
+    private void OnDisable() => handlers = null;
 }

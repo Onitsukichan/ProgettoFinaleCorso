@@ -3072,6 +3072,7 @@ GameObject:
   - component: {fileID: 1125553151}
   - component: {fileID: 1125553153}
   - component: {fileID: 1125553154}
+  - component: {fileID: 1125553155}
   m_Layer: 0
   m_Name: Managers
   m_TagString: Untagged
@@ -3130,7 +3131,6 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cameraManager: {fileID: 1125553142}
-  resolutionView: {fileID: 731859941}
   green:
     label: Green
     prefab: {fileID: 4960661295979132827, guid: e6a7389facbb2f04083d522ca97de331, type: 3}
@@ -3318,6 +3318,20 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   cameraManager: {fileID: 1125553142}
   view: {fileID: 731859941}
+--- !u!114 &1125553155
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1125553138}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 41184313296102a4e9fc560b5a07a2f1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  maxStamina: 5
+  maxSanity: 5
 --- !u!1 &1131456935
 GameObject:
   m_ObjectHideFlags: 0
@@ -4426,6 +4440,54 @@ MonoBehaviour:
   destination: {fileID: 1114590861}
   isOtherworldDoor: 0
   teleporter: {fileID: 1125553143}
+--- !u!1 &1593075901
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1593075903}
+  - component: {fileID: 1593075902}
+  m_Layer: 0
+  m_Name: GameManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1593075902
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1593075901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 057edd4d381f95e468f94957ef98222a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  startingCharacter: {fileID: 11400000, guid: 643813b80c55f5c409a40dddca407920, type: 2}
+  startingAncientOne: {fileID: 11400000, guid: a6b9e70eda86c9f4baacd392cd2bcdb3, type: 2}
+  autoStart: 1
+  hub: {fileID: 11400000, guid: 6b0b3b767e7aa2949966cb01271693ef, type: 2}
+--- !u!4 &1593075903
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1593075901}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 11.73185, y: 15.062256, z: 0.3456577}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1645752748
 GameObject:
   m_ObjectHideFlags: 0
@@ -5768,3 +5830,4 @@ SceneRoots:
   - {fileID: 1213763748}
   - {fileID: 2006335992}
   - {fileID: 663208964}
+  - {fileID: 1593075903}
