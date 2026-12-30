@@ -16,7 +16,7 @@ public static class GameContextBuilder
             activePlayer = pm != null ? pm.activePlayer : null,
             lastResults = dice != null ? dice.Results : new List<DieResult>(),
             currentDoomTrackIndex = dm != null ? dm.DoomTrackIndex : 0,
-            currentElderSignsCollected = pm != null ? dm.ElderSignsCollected : 0,
+            currentElderSignsCollected = dm != null ? dm.ElderSignsCollected : 0,
             greatOldOne = dm != null ? dm.GreatOldOne : null,
             greatOldOneAwakened = dm != null && dm.IsAwakened,
             actualClockHour = clock != null ? clock.CurrentHour : default,

@@ -8,7 +8,7 @@ public static class DiceCubeGenerator
 {
     // Ordine delle facce: +X, -X, +Y, -Y, +Z, -Z
     // Corrisponde all'ordine delle sottomesh del mesh
-    [MenuItem("Tools/ElderSign/Generate Dice Cube")]
+    [MenuItem("Elder Sign/Generate Dice Cube")]
     static void Generate()
     {
         var mesh = BuildCube();

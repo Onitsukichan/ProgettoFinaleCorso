@@ -2,7 +2,7 @@ using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
 
-[CreateAssetMenu(menuName = "ElderSign/Dice/Red", fileName = "RedDice")]
+[CreateAssetMenu(menuName = "Elder Sign/Dice/Red", fileName = "RedDice")]
 public class RedDice : BaseDice
 {
     protected override string DiceColor => "red";

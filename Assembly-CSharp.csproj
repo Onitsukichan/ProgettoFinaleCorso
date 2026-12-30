@@ -84,12 +84,14 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\EnvMapAnimator.cs" />
     <Compile Include="Assets\Scripts\Models\BaseSO\BaseDice.cs" />
     <Compile Include="Assets\ScriptableObjects\Dice\YellowDice.cs" />
+    <Compile Include="Assets\Scripts\Events\DoomAdvancedEvent.cs" />
     <Compile Include="Assets\ScriptableObjects\Dice\GreenDice.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_A.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark01_UGUI.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\SimpleScript.cs" />
     <Compile Include="Assets\Scripts\SpineProxy.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark04.cs" />
+    <Compile Include="Assets\Scripts\Events\MidnightEvent.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ChatController.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\ObjectSpin.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_PhoneNumberValidator.cs" />
@@ -100,7 +102,9 @@
     <Compile Include="Assets\Scripts\UI\TaskIconView.cs" />
     <Compile Include="Assets\Scripts\UI\DieView.cs" />
     <Compile Include="Assets\Scripts\Models\BaseSO\Channel\EffectChannelSO.cs" />
+    <Compile Include="Assets\Scripts\Events\MonsterSpawnedEvent.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_DigitValidator.cs" />
+    <Compile Include="Assets\Scripts\Events\GameEvents.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_FrameRateCounter.cs" />
     <Compile Include="Assets\Scripts\Managers\MonsterRegistry.cs" />
     <Compile Include="Assets\Scripts\Managers\DeckManager.cs" />
@@ -140,6 +144,7 @@
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\CameraController.cs" />
     <Compile Include="Assets\Scripts\Dices\DiceReader.cs" />
     <Compile Include="Assets\Scripts\InteractableObjects\Computer.cs" />
+    <Compile Include="Assets\Scripts\Events\GameEventSO.cs" />
     <Compile Include="Assets\Scripts\Managers\AdventureChoiceController.cs" />
     <Compile Include="Assets\Scripts\Models\Builders\GameContextBuilder.cs" />
     <Compile Include="Assets\Scripts\Managers\DoomManager.cs" />
@@ -147,7 +152,9 @@
     <Compile Include="Assets\Scripts\InteractableObjects\Sofa.cs" />
     <Compile Include="Assets\Scripts\Movements\RoomAnchor.cs" />
     <Compile Include="Assets\TextMesh Pro\Examples &amp; Extras\Scripts\Benchmark03.cs" />
+    <Compile Include="Assets\Scripts\Events\DiceRolledEvent.cs" />
     <Compile Include="Assets\Scripts\Movements\PlayerController.cs" />
+    <Compile Include="Assets\Scripts\Events\EventHub.cs" />
     <Compile Include="Assets\Scripts\InteractableObjects\BoardGrandeAntico.cs" />
     <Compile Include="Assets\Scripts\Models\InteractableObject.cs" />
     <Compile Include="Assets\Scripts\UI\HalfTaskIconView.cs" />

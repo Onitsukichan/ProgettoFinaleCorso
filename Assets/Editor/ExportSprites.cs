@@ -7,7 +7,7 @@ using UnityEngine;
 
 public static class ExportSprites
 {
-    [MenuItem("Tools/ElderSign/Export Sprites as PNG")]
+    [MenuItem("Elder Sign/Export Sprites as PNG")]
     static void Export()
     {
         var paths = Selection.objects
