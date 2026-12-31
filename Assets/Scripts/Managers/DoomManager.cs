@@ -40,12 +40,13 @@ public class DoomManager : MonoBehaviour
         }
 
         DoomTrackIndex = target;
-        GameEvents.Hub?.DoomAdvanced?.Raise(GameContextBuilder.Build());
         if (DoomTrackIndex >= GreatOldOne.doomTrack.Count)
         {
             IsAwakened = true;
             GameEvents.Hub?.AwakenedOlderOne?.Raise(GameContextBuilder.Build());
+            return;
         }
+        GameEvents.Hub?.DoomAdvanced?.Raise(GameContextBuilder.Build());
     }
 
     public void AddElderSign(int amount = 1)

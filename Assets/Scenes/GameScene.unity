@@ -4450,6 +4450,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1593075903}
   - component: {fileID: 1593075902}
+  - component: {fileID: 1593075904}
   m_Layer: 0
   m_Name: GameManager
   m_TagString: Untagged
@@ -4488,6 +4489,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1593075904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1593075901}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9345e1a3fbb60494ea7e4dbffa5a871b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  channel: {fileID: 11400000, guid: f428fab2a31b6dc4bb5b61b54a9ef63d, type: 2}
 --- !u!1 &1645752748
 GameObject:
   m_ObjectHideFlags: 0
@@ -4672,6 +4686,7 @@ MonoBehaviour:
   adventureSlotPrefab: {fileID: 1740520688515238106, guid: 945ab5d86cbd8f64a918f1996483a0b0, type: 3}
   otherworldSlotPrefab: {fileID: 7308079936173389643, guid: c444c0d96bd36524caafebdf6ee3a81a, type: 3}
   backButton: {fileID: 740758888}
+  labelSlotPrefab: {fileID: 655410933415292744, guid: 65fae0c88ed3e6e49a4794d8aa8ba6e0, type: 3}
 --- !u!1 &1755938164
 GameObject:
   m_ObjectHideFlags: 0

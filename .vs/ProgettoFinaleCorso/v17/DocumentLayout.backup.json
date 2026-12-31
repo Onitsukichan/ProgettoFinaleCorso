@@ -3,16 +3,32 @@
   "WorkspaceRootPath": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|c:\\users\\namir\\source\\repos\\eserciziscuola\\progettofinalecorso\\assets\\scripts\\managers\\doommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\managers\\doommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\doommanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\ui\\cardresolutionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\cardresolutionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\managers\\dicepoolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\dicepoolmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\managers\\turnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\turnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|c:\\users\\namir\\source\\repos\\eserciziscuola\\progettofinalecorso\\assets\\scripts\\managers\\eventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\eventmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\events\\eventhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\events\\eventhub.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\events\\awakenedolderoneevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\events\\awakenedolderoneevent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\ui\\cardresolutionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\ui\\cardresolutionview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\models\\instances\\gamecontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -41,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\interactableobjects\\dicepedestal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\interactableobjects\\dicepedestal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\managers\\turnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\managers\\turnmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{EEB05394-38B4-0CD6-6E0F-B270568B6323}|Assembly-CSharp.csproj|C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\assets\\scripts\\ui\\dieview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -90,8 +102,45 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EventManager.cs",
+              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\EventManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\EventManager.cs",
+              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\EventManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\EventManager.cs",
+              "ViewState": "AgIAAIIAAAAAAAAAAAAYwI0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T23:55:01.637Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EventHub.cs",
+              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Events\\EventHub.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Events\\EventHub.cs",
+              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Events\\EventHub.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Events\\EventHub.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAQwBcAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T23:47:57.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AwakenedOlderOneEvent.cs",
+              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Events\\AwakenedOlderOneEvent.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Events\\AwakenedOlderOneEvent.cs",
+              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Events\\AwakenedOlderOneEvent.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Events\\AwakenedOlderOneEvent.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T23:46:30.633Z"
+            },
             {
               "$type": "Document",
               "DocumentIndex": 0,
@@ -100,26 +149,14 @@
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\DoomManager.cs",
               "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\DoomManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\Managers\\DoomManager.cs",
-              "ViewState": "AgIAACIAAAAAAAAAAAAAwC4AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAwCMAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T23:42:10.116Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "GameContextBuilder.cs",
-              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
-              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAqwA8AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T23:49:21.436Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "GameContext.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\Instances\\GameContext.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Models\\Instances\\GameContext.cs",
@@ -131,19 +168,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 1,
               "Title": "DicePoolManager.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\DicePoolManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\DicePoolManager.cs",
               "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\DicePoolManager.cs",
               "RelativeToolTip": "Assets\\Scripts\\Managers\\DicePoolManager.cs",
-              "ViewState": "AgIAAFMAAAAAAAAAAAAAwF0AAAAFAAAAAAAAAA==",
+              "ViewState": "AgIAAH8AAAAAAAAAAAAkwJAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T20:39:22.472Z"
+              "WhenOpened": "2026-11-21T20:39:22.472Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "CardResolutionView.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\UI\\CardResolutionView.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\CardResolutionView.cs",
@@ -155,7 +193,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "AdventureChoiceController.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\AdventureChoiceController.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\AdventureChoiceController.cs",
@@ -167,7 +205,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "DicePedestal.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\InteractableObjects\\DicePedestal.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\InteractableObjects\\DicePedestal.cs",
@@ -179,7 +217,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "DieResult.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\Instances\\DieResult.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Models\\Instances\\DieResult.cs",
@@ -191,7 +229,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
+              "Title": "TurnManager.cs",
+              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\TurnManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\TurnManager.cs",
+              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\TurnManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Managers\\TurnManager.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAcwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T21:44:47.801Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GameContextBuilder.cs",
+              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
+              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Models\\Builders\\GameContextBuilder.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwA8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T23:49:21.436Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "CardView.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\UI\\CardView.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\CardView.cs",
@@ -203,7 +266,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "InteractableObject.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\InteractableObject.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Models\\InteractableObject.cs",
@@ -215,7 +278,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "DieView.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\UI\\DieView.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\DieView.cs",
@@ -227,19 +290,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "TurnManager.cs",
-              "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\TurnManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\TurnManager.cs",
-              "ToolTip": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\TurnManager.cs",
-              "RelativeToolTip": "Assets\\Scripts\\Managers\\TurnManager.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAxwCIAAAAXAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T21:44:47.801Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 17,
               "Title": "TestCardGenerator.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Editor\\TestCardGenerator.cs",
               "RelativeDocumentMoniker": "Assets\\Editor\\TestCardGenerator.cs",
@@ -251,7 +302,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 22,
               "Title": "AdventureCardChoiceUI.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\UI\\AdventureCardChoiceUI.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\AdventureCardChoiceUI.cs",
@@ -259,12 +310,11 @@
               "RelativeToolTip": "Assets\\Scripts\\UI\\AdventureCardChoiceUI.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAAjAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-21T13:59:57.248Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-21T13:59:57.248Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "BaseTask.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Models\\BaseSO\\BaseTask.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Models\\BaseSO\\BaseTask.cs",
@@ -276,7 +326,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "RewardPenalityIconView.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\UI\\RewardPenalityIconView.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\UI\\RewardPenalityIconView.cs",
@@ -288,7 +338,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 18,
               "Title": "DeckManager.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\DeckManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\DeckManager.cs",
@@ -300,7 +350,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 19,
               "Title": "AdventureRoomManager.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\AdventureRoomManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\AdventureRoomManager.cs",
@@ -312,7 +362,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 17,
+              "DocumentIndex": 20,
               "Title": "AdventureSelectionManager.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\AdventureSelectionManager.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\AdventureSelectionManager.cs",
@@ -324,7 +374,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 18,
+              "DocumentIndex": 21,
               "Title": "MonsterRegistry.cs",
               "DocumentMoniker": "C:\\Users\\Namir\\source\\repos\\EserciziScuola\\ProgettoFinaleCorso\\Assets\\Scripts\\Managers\\MonsterRegistry.cs",
               "RelativeDocumentMoniker": "Assets\\Scripts\\Managers\\MonsterRegistry.cs",

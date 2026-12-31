@@ -46,7 +46,7 @@ public class GameManager : MonoBehaviour
 
         if (PlayerManager.Instance == null || DeckManager.Instance == null ||
             DoomManager.Instance == null || TurnManager.Instance == null ||
-            MonsterRegistry.Instance == null)
+            MonsterRegistry.Instance == null || EffectResolver.Instance == null)
         {
             Debug.LogError("[GameManager] Manca un manager nella scena.");
             return;

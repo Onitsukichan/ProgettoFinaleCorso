@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -16,6 +17,8 @@ public class ChoiceListUI : MonoBehaviour
     [SerializeField] private GameObject adventureSlotPrefab;
     [SerializeField] private GameObject otherworldSlotPrefab;
     [SerializeField] private Button backButton;
+    
+    [SerializeField] private GameObject labelSlotPrefab;   // es. BTN_ScegliCarta
 
     public static bool IsOpen { get; private set; }
 
@@ -28,7 +31,33 @@ public class ChoiceListUI : MonoBehaviour
         Instance = this;
         if (backButton != null) backButton.onClick.AddListener(Close);
     }
+    public void Open(List<string> labels, System.Action<int> callback)
+    {
+        onChosen = callback;
+        Clear();
 
+        for (int i = 0; i < labels.Count; i++)
+        {
+            if (labelSlotPrefab == null)
+            {
+                Debug.LogWarning("[ChoiceListUI] labelSlotPrefab mancante");
+                continue;
+            }
+
+            var slot = Instantiate(labelSlotPrefab, contentParent);
+            spawned.Add(slot);
+
+            var text = slot.GetComponentInChildren<TMP_Text>(true);
+            if (text != null) text.text = labels[i];
+
+            int index = i;
+            var btn = slot.GetComponentInChildren<Button>(true);
+            if (btn != null) btn.onClick.AddListener(() => Choose(index));
+        }
+
+        IsOpen = true;
+        if (panelRoot != null) panelRoot.SetActive(true);
+    }
     public void Open(List<BaseTaskCard> cards, System.Action<int> callback)
     {
         onChosen = callback;

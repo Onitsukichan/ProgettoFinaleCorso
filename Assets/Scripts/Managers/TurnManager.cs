@@ -25,7 +25,7 @@ public class TurnManager : MonoBehaviour
 
         int next = ((int)CurrentHour + 1) % 4;
         CurrentHour = (HourOfClock)next;
-        OnHourChanged?.Invoke(CurrentHour);
+        //OnHourChanged?.Invoke(CurrentHour);
     }
 
     public void EndTurn()

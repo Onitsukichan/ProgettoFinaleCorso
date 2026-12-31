@@ -83,8 +83,6 @@ public class DicePoolManager : MonoBehaviour
 
         if (Results.Count > i) Results.RemoveRange(i, Results.Count - i);
 
-        GameEvents.Hub?.DiceRolled?.Raise(GameContextBuilder.Build());
-
         Debug.Log($"Risultati: {string.Join(", ", Results.ConvertAll(r => $"{r.face}:{r.state}"))}");
         
     }
@@ -113,6 +111,9 @@ public class DicePoolManager : MonoBehaviour
         CollectResults();
         IsRolling = false;
         CardResolutionManager.Instance?.SetDice(Results);
+
+        GameEvents.Hub?.DiceRolled?.Raise(GameContextBuilder.Build());
+
     }
 
     public void RerollDice(List<DieResult> rerollable)
@@ -140,6 +141,8 @@ public class DicePoolManager : MonoBehaviour
         CollectResults();
         IsRolling = false;
         CardResolutionManager.Instance?.SetDice(Results);
+        GameEvents.Hub?.DiceRolled?.Raise(GameContextBuilder.Build());
+
     }
     public void SetActiveTray(RoomAnchor currentRoom)
     {
